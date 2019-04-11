@@ -1,5 +1,6 @@
-# Welcome to the NickProgramm.github.io wiki!
+# How to use my file repository
+## Rules:
+1. Do not write insults and spam, otherwise you will get banned✔
+2. Do not use the code for commercial purposes💸
 
-Here you will find the answer to any question.👍
-
-# Sorry but this page is temporarily not available.
+### Sorry, but the page is not finished yet.
